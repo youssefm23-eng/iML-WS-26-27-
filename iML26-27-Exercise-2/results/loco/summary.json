@@ -1,0 +1,36 @@
+{
+  "dataset_info": {
+    "n_rows_raw": 53940,
+    "n_zero_dimension": 20,
+    "n_rows": 53920
+  },
+  "n_splits": 10,
+  "redundancy": {
+    "pearson_carat_volume": 0.9782803341639923,
+    "spearman_carat_volume": 0.9984017484499561,
+    "pearson_carat_x": 0.9777786202813763,
+    "pearson_depth_formula": 0.5006465291007043,
+    "median_abs_depth_error": 0.02661448140901257,
+    "share_depth_within_1_point": 0.9985163204747775
+  },
+  "learners": [
+    {
+      "learner": "Linear regression",
+      "rmse_full": 1138.5237650589643,
+      "rmse_without_carat": 1572.177930906951,
+      "loco_mean": 1175507.0828268218,
+      "loco_se": 20554.270870841287,
+      "loco_relative_to_full_mse": 0.9068616772626689,
+      "folds_with_loco_above_0": 10
+    },
+    {
+      "learner": "Random forest",
+      "rmse_full": 612.853661688233,
+      "rmse_without_carat": 627.0952832025722,
+      "loco_mean": 17658.883570239046,
+      "loco_se": 4322.286722558092,
+      "loco_relative_to_full_mse": 0.047016432483126244,
+      "folds_with_loco_above_0": 9
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+[build-system]
+requires      = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name            = "iml-fool-methods"
+version         = "0.1.0"
+description     = "iML 26/27 Exercise 2: fooling feature-importance methods (CFI, PFI, PIMP, LOCO) on real datasets"
+readme          = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "scipy>=1.11",
+    "scikit-learn>=1.4",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["iml_fool_methods"]
+
+[tool.pytest.ini_options]
+testpaths  = ["tests"]
+pythonpath = ["."]
+
+# Recommended (not enforced) code style.
+[tool.ruff]
+target-version = "py310"
+line-length    = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

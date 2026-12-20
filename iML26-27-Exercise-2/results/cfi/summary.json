@@ -1,0 +1,54 @@
+{
+  "dataset_info": {
+    "n_rows_raw": 21613,
+    "n_identity_violations": 0,
+    "n_rows": 21613
+  },
+  "n_train": 15129,
+  "n_test": 6484,
+  "test_mse_log_price": 0.030117091044785212,
+  "test_r2": 0.8907433750704943,
+  "n_repeats": 20,
+  "samplers": [
+    {
+      "sampler": "A. Marginal (= PFI)",
+      "n_groups_test": 1,
+      "cfi_mean": 0.0748989509,
+      "cfi_se": 0.0003741843,
+      "cfi_relative_to_test_mse": 2.4869251405,
+      "share_impossible_houses": 0.9966918569,
+      "mean_abs_mismatch_sqft": 966.5423349784,
+      "median_abs_mismatch_sqft_if_impossible": 770.0
+    },
+    {
+      "sampler": "B2. Tree subgroups (depth 2)",
+      "n_groups_test": 4,
+      "cfi_mean": 0.0236393157,
+      "cfi_se": 0.0002221792,
+      "cfi_relative_to_test_mse": 0.7849136432,
+      "share_impossible_houses": 0.9932757557,
+      "mean_abs_mismatch_sqft": 525.0359500308,
+      "median_abs_mismatch_sqft_if_impossible": 430.0
+    },
+    {
+      "sampler": "B4. Tree subgroups (depth 4)",
+      "n_groups_test": 15,
+      "cfi_mean": 0.0058998487,
+      "cfi_se": 6.13832e-05,
+      "cfi_relative_to_test_mse": 0.1958970315,
+      "share_impossible_houses": 0.9837446021,
+      "mean_abs_mismatch_sqft": 261.188325108,
+      "median_abs_mismatch_sqft_if_impossible": 210.0
+    },
+    {
+      "sampler": "C. Exact",
+      "n_groups_test": null,
+      "cfi_mean": 5.377642776e-18,
+      "cfi_se": 1.319326548e-18,
+      "cfi_relative_to_test_mse": 1.785578417e-16,
+      "share_impossible_houses": 0.0,
+      "mean_abs_mismatch_sqft": 0.0,
+      "median_abs_mismatch_sqft_if_impossible": 0.0
+    }
+  ]
+}

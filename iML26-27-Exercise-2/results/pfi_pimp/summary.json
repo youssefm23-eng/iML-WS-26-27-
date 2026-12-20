@@ -1,0 +1,58 @@
+{
+  "dataset_info": {
+    "n_rows": 30000,
+    "default_rate": 0.2212
+  },
+  "n_train": 21000,
+  "n_test": 9000,
+  "test_accuracy": 0.8225555555555556,
+  "test_log_loss": 0.4310760143670597,
+  "share_test_predicted_default": 0.11711111111111111,
+  "n_repeats": 5,
+  "n_rounds": 100,
+  "bonferroni_threshold": 0.002173913043478261,
+  "smallest_empirical_p": 0.009900990099009901,
+  "null_accuracy_share_exactly_zero": 0.9421739130434783,
+  "null_accuracy_median_sd": 1.984979133986954e-05,
+  "n_significant_accuracy": 19,
+  "n_accuracy_pfi_above_0": 19,
+  "accuracy_pimp_equals_sign_of_pfi": true,
+  "n_significant_log_loss": 17,
+  "n_significant_empirical_any": 0,
+  "features_fooling_pfi_accuracy": [
+    "PAY_5",
+    "BILL_AMT4",
+    "PAY_4",
+    "BILL_AMT6"
+  ],
+  "highlight": "PAY_5",
+  "highlight_row": {
+    "prob_change": 0.012045048854982886,
+    "pfi_accuracy": -0.00013333333333331865,
+    "p_accuracy": 1.0,
+    "p_accuracy_empirical": 1.0,
+    "null_degenerate_accuracy": false,
+    "pfi_log_loss": 0.0020920681995373557,
+    "p_log_loss": 2.07961203336558e-95,
+    "p_log_loss_empirical": 0.009900990099009901,
+    "null_degenerate_log_loss": false,
+    "fools_pfi_accuracy": true,
+    "significant_accuracy": false,
+    "significant_log_loss": true
+  },
+  "contrast": "PAY_AMT5",
+  "contrast_row": {
+    "prob_change": 0.010794195762758349,
+    "pfi_accuracy": 0.0008222222222222297,
+    "p_accuracy": 0.0,
+    "p_accuracy_empirical": 0.009900990099009901,
+    "null_degenerate_accuracy": false,
+    "pfi_log_loss": -4.404602602001706e-05,
+    "p_log_loss": 0.6535813450729417,
+    "p_log_loss_empirical": 0.6633663366336634,
+    "null_degenerate_log_loss": false,
+    "fools_pfi_accuracy": false,
+    "significant_accuracy": true,
+    "significant_log_loss": false
+  }
+}
